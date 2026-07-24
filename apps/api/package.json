@@ -1,0 +1,13 @@
+{
+  "name": "@spec-driven/api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "python -m uvicorn app.main:app --reload",
+    "build": "python -m compileall app",
+    "lint": "ruff check .",
+    "test": "pytest",
+    "typecheck": "mypy app",
+    "openapi": "python scripts/export_openapi.py"
+  }
+}
