@@ -1,0 +1,18 @@
+# Normalize text files to LF for consistent behavior across Windows and macOS.
+* text=auto eol=lf
+
+# Keep Windows shell scripts using CRLF where appropriate.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files should never be normalized.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.tar binary
